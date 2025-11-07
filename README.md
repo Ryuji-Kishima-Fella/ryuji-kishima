@@ -23,7 +23,7 @@ Python • Git • GitHub • Tkinter • CustomTkinter • Pygame • OpenCV �
 ## ✉️ Contact
 I’m open to remote junior roles, freelance or internship opportunities.  
 Preferred contact: a dedicated alias email or a message on GitHub (use the repo issues for project discussion).  
-Email (alias): `ryujikijima911@gmail.com'  
+Email (alias): `ryujikijima911@gmail.com`  
 
 ---
 
