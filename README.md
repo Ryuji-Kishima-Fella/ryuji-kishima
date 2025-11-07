@@ -1,4 +1,4 @@
-# Hi — I’m Ryuji (alias) 👋
+# Hi — I’m Ryuji Kishima (alias) 👋
 
 I’m a self-taught/undergraduate Python developer building small, practical projects while learning software development and version control.  
 I focus on beginner-to-intermediate Python projects that I can finish, document, and expand over time.
